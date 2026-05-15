@@ -1,0 +1,500 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777475743224,
+  "projectRoot": "/workspace/repo",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "react",
+        "version": "19.2.4",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.4",
+        "category": "frontend"
+      },
+      {
+        "name": "vite",
+        "version": "8.0.2",
+        "category": "build"
+      },
+      {
+        "name": "vitest",
+        "version": "4.1.1",
+        "category": "testing"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npx tsc -b --force 2>&1 | tail -60; echo \"EXIT=$?\"",
+    "testCommand": "npm test",
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "vite",
+      "build": "tsc -b && vite build",
+      "lint": "eslint .",
+      "preview": "vite preview",
+      "test": "vitest run",
+      "test:watch": "vitest",
+      "test:ui": "vitest --ui",
+      "test:unit": "vitest run tests/unit",
+      "test:component": "vitest run tests/component",
+      "test:integration": "vitest run tests/integration",
+      "test:api": "vitest run tests/api",
+      "test:coverage": "vitest run --coverage"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "public",
+      "src",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 1,
+      "lastAccessed": 1777475743151,
+      "keyFiles": [
+        "BMS-SESSION-FOR-DEV.md"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 3,
+      "lastAccessed": 1777475743151,
+      "keyFiles": [
+        "dashboard-logo.png",
+        "favicon.svg",
+        "icons.svg"
+      ]
+    },
+    "specs": {
+      "path": "specs",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777475743213,
+      "keyFiles": []
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 3,
+      "lastAccessed": 1777475743217,
+      "keyFiles": [
+        "App.tsx",
+        "index.css",
+        "main.tsx"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1777475743218,
+      "keyFiles": [
+        "setup.ts"
+      ]
+    },
+    "src/assets": {
+      "path": "src/assets",
+      "purpose": "Static assets",
+      "fileCount": 2,
+      "lastAccessed": 1777475743221,
+      "keyFiles": [
+        "hero.png",
+        "vite.svg"
+      ]
+    },
+    "src/components": {
+      "path": "src/components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1777475743221,
+      "keyFiles": []
+    },
+    "src/lib": {
+      "path": "src/lib",
+      "purpose": "Library code",
+      "fileCount": 1,
+      "lastAccessed": 1777475743221,
+      "keyFiles": [
+        "utils.ts"
+      ]
+    },
+    "src/pages": {
+      "path": "src/pages",
+      "purpose": "Page components",
+      "fileCount": 2,
+      "lastAccessed": 1777475743222,
+      "keyFiles": [
+        "Overview.tsx",
+        "Trends.tsx"
+      ]
+    },
+    "src/services": {
+      "path": "src/services",
+      "purpose": "Business logic services",
+      "fileCount": 18,
+      "lastAccessed": 1777475743222,
+      "keyFiles": [
+        "DentalService.ts",
+        "appointmentService.ts",
+        "bmsSession.ts"
+      ]
+    },
+    "tests/api": {
+      "path": "tests/api",
+      "purpose": "API routes",
+      "fileCount": 3,
+      "lastAccessed": 1777475743222,
+      "keyFiles": [
+        "errorHandling.test.ts",
+        "sessionApi.test.ts",
+        "sqlApi.test.ts"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/pages/pharmacy/PharmacyOpd.tsx",
+      "accessCount": 104,
+      "lastAccessed": 1777527500866,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/OpdRefer.tsx",
+      "accessCount": 55,
+      "lastAccessed": 1777514910810,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/OpdExamRoom.tsx",
+      "accessCount": 52,
+      "lastAccessed": 1777532453811,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/pharmacy/PharmacyIpd.tsx",
+      "accessCount": 49,
+      "lastAccessed": 1777527505548,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/ipd/IpdInpatient.tsx",
+      "accessCount": 46,
+      "lastAccessed": 1777539551655,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/support/SupportLab.tsx",
+      "accessCount": 37,
+      "lastAccessed": 1777517828559,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/EmergencyMedicine.tsx",
+      "accessCount": 37,
+      "lastAccessed": 1777537574016,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/support/SupportXray.tsx",
+      "accessCount": 36,
+      "lastAccessed": 1777517849557,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/Overview.tsx",
+      "accessCount": 36,
+      "lastAccessed": 1777517921511,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/support/SupportOr.tsx",
+      "accessCount": 33,
+      "lastAccessed": 1777517961256,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/OpdPhysiotherapy.tsx",
+      "accessCount": 29,
+      "lastAccessed": 1777538689046,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/Trends.tsx",
+      "accessCount": 24,
+      "lastAccessed": 1777514709119,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/OpdSpecialClinic.tsx",
+      "accessCount": 24,
+      "lastAccessed": 1777528579563,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/Appointments.tsx",
+      "accessCount": 17,
+      "lastAccessed": 1777532677750,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/support/Dentistry.tsx",
+      "accessCount": 15,
+      "lastAccessed": 1777514514865,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/OpdScreen.tsx",
+      "accessCount": 14,
+      "lastAccessed": 1777532278047,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/finance/FinanceInsurance.tsx",
+      "accessCount": 12,
+      "lastAccessed": 1777517893558,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/ipd/IpdDelivery.tsx",
+      "accessCount": 11,
+      "lastAccessed": 1777546176813,
+      "type": "file"
+    },
+    {
+      "path": "src/services/pharmacyOpdService.ts",
+      "accessCount": 8,
+      "lastAccessed": 1777527532960,
+      "type": "file"
+    },
+    {
+      "path": "src/services/kpiService.ts",
+      "accessCount": 7,
+      "lastAccessed": 1777537514316,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/finance/FinanceTreatmentCost.tsx",
+      "accessCount": 6,
+      "lastAccessed": 1777514054160,
+      "type": "file"
+    },
+    {
+      "path": "nginx.conf",
+      "accessCount": 5,
+      "lastAccessed": 1777476953261,
+      "type": "file"
+    },
+    {
+      "path": "src/services/opdPhysioService.ts",
+      "accessCount": 5,
+      "lastAccessed": 1777537752855,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/PttypeDistributionCard.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1777513411753,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/InfoTooltip.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1777518027157,
+      "type": "file"
+    },
+    {
+      "path": "src/services/pharmacyIpdService.ts",
+      "accessCount": 4,
+      "lastAccessed": 1777521179759,
+      "type": "file"
+    },
+    {
+      "path": "vite.config.ts",
+      "accessCount": 3,
+      "lastAccessed": 1777476930554,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/OpdKpiCard.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1777513319309,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/IpdKpiCard.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1777513331113,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/ErKpiCard.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1777513343374,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/AppointmentKpiCard.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1777513357955,
+      "type": "file"
+    },
+    {
+      "path": "src/components/charts/OpdDepartmentDonutChart.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1777513375154,
+      "type": "file"
+    },
+    {
+      "path": "src/components/charts/InpatientWardChart.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1777513390552,
+      "type": "file"
+    },
+    {
+      "path": "docs/BMS-SESSION-FOR-DEV.md",
+      "accessCount": 2,
+      "lastAccessed": 1777476678250,
+      "type": "file"
+    },
+    {
+      "path": "src/services/bmsSession.ts",
+      "accessCount": 2,
+      "lastAccessed": 1777476917661,
+      "type": "file"
+    },
+    {
+      "path": "src/hooks/useQuery.ts",
+      "accessCount": 2,
+      "lastAccessed": 1777519580555,
+      "type": "file"
+    },
+    {
+      "path": "src/types/index.ts",
+      "accessCount": 2,
+      "lastAccessed": 1777519588916,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/DateRangePicker.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1777522936566,
+      "type": "file"
+    },
+    {
+      "path": "src/services/financeService.ts",
+      "accessCount": 2,
+      "lastAccessed": 1777537501408,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 1,
+      "lastAccessed": 1776397354925,
+      "type": "file"
+    },
+    {
+      "path": "Dockerfile",
+      "accessCount": 1,
+      "lastAccessed": 1777475961247,
+      "type": "file"
+    },
+    {
+      "path": "docker-compose.yaml",
+      "accessCount": 1,
+      "lastAccessed": 1777475961549,
+      "type": "file"
+    },
+    {
+      "path": "src/hooks/useChartExport.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777479789517,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/ChartExportMenu.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1777479802812,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/CardTitleWithTooltip.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1777483684063,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/opd/OpdDashboard.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1777483721447,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/KpiCardGrid.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1777513260315,
+      "type": "file"
+    },
+    {
+      "path": "src/services/DentalService.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777513706810,
+      "type": "file"
+    },
+    {
+      "path": "src/components/dashboard/RetryError.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1777517747554,
+      "type": "file"
+    },
+    {
+      "path": "src/services/queryBuilder.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777519580150,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

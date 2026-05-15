@@ -1,0 +1,1 @@
+{"mcpServers":{"vite":{"type":"sse","url":"http://localhost:5173/__mcp/sse"},"vite-client-tools":{"url":"http://localhost:5173/mcp"}}}
